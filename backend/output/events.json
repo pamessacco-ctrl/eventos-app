@@ -1,35 +1,18 @@
 {
-  "generado": "2026-12-26T03:52:58.793627+00:00",
-  "total_eventos": 682,
+  "generado": "2026-12-26T12:10:02.975533+00:00",
+  "total_eventos": 680,
   "resumen_por_fuente": {
     "quality_center": 40,
     "all_access": "ERROR: 403 Client Error: Forbidden for url: https://www.allaccess.com.ar/",
     "livepass": 92,
     "mi_anticipada": "ERROR: 429 Client Error: Too Many Requests for url: https://mianticipada.com/obtener_eventos/?cantidad_eventos=500",
-    "venti": 389,
+    "venti": 387,
     "turbo_entrada": 6,
     "movistar_arena": 51,
     "entrada_uno": 129,
     "rosario_en_cartel": "ERROR: HTTPSConnectionPool(host='www.rosarioencartel.com.ar', port=443): Read timed out. (read timeout=70)"
   },
   "eventos": [
-    {
-      "titulo": "EMI GALVAN @ CULT NAVIDAD",
-      "venue": "Mood",
-      "ciudad": "Catamarca",
-      "provincia": "Catamarca",
-      "fecha_inicio": "2026-12-25T02:59:00.000Z",
-      "fecha_fin": null,
-      "categoria": null,
-      "precio_desde": null,
-      "moneda": "ARS",
-      "imagen_url": "https://images.venti.live/user-images/1795558807287-lg.jpg",
-      "ticket_url": "https://venti.live/evento/eni-galvan-cult-navidad",
-      "fuente": "venti.live",
-      "id": "5fa86181b145f4f9",
-      "artista_internacional": null,
-      "prioridad_destacado": null
-    },
     {
       "titulo": "Navidad y Año Nuevo en Wika x Flou",
       "venue": "Wika Club",
@@ -180,23 +163,6 @@
       "ticket_url": "https://livepass.com.ar/events/mariano-castro-clerici-trio-en-ccnu",
       "fuente": "livepass.com.ar",
       "id": "93b8acce478b922f",
-      "artista_internacional": null,
-      "prioridad_destacado": null
-    },
-    {
-      "titulo": "FRCTL & Fam Producciones presentan: FIDEL NADAL",
-      "venue": "TCQ",
-      "ciudad": "Buenos Aires",
-      "provincia": "Buenos Aires",
-      "fecha_inicio": "2026-12-26T01:00:00.000Z",
-      "fecha_fin": null,
-      "categoria": null,
-      "precio_desde": null,
-      "moneda": "ARS",
-      "imagen_url": "https://images.venti.live/user-images/1793365085291-lg.jpg",
-      "ticket_url": "https://venti.live/evento/tcq-frctl-bar-presentan-fidel-nadal",
-      "fuente": "venti.live",
-      "id": "577e5f5220e66366",
       "artista_internacional": null,
       "prioridad_destacado": null
     },
