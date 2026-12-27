@@ -1,15 +1,15 @@
 {
-  "generado": "2026-12-27T12:22:46.348702+00:00",
-  "total_eventos": 665,
+  "generado": "2026-12-27T21:42:02.992847+00:00",
+  "total_eventos": 667,
   "resumen_por_fuente": {
     "quality_center": 40,
     "all_access": "ERROR: 403 Client Error: Forbidden for url: https://www.allaccess.com.ar/",
     "livepass": 75,
     "mi_anticipada": "ERROR: 429 Client Error: Too Many Requests for url: https://mianticipada.com/obtener_eventos/?cantidad_eventos=500",
-    "venti": 370,
+    "venti": 371,
     "turbo_entrada": 5,
     "movistar_arena": 51,
-    "entrada_uno": 126,
+    "entrada_uno": 127,
     "rosario_en_cartel": 13
   },
   "eventos": [
@@ -2662,6 +2662,23 @@
       "ticket_url": "https://venti.live/evento/chinwezz-y-amigos",
       "fuente": "venti.live",
       "id": "d9775713e959633e",
+      "artista_internacional": null,
+      "prioridad_destacado": null
+    },
+    {
+      "titulo": "🌴LA PARANOLI  8 DE ENERO🌴",
+      "venue": "Tattersall San Isidro",
+      "ciudad": "Buenos Aires",
+      "provincia": "Buenos Aires",
+      "fecha_inicio": "2027-01-09T01:00:00.000Z",
+      "fecha_fin": null,
+      "categoria": null,
+      "precio_desde": null,
+      "moneda": "ARS",
+      "imagen_url": "https://images.venti.live/user-images/1798385026556-lg.jpg",
+      "ticket_url": "https://venti.live/evento/la-paranoli-8-de-enero",
+      "fuente": "venti.live",
+      "id": "a91c2f3075c2cc00",
       "artista_internacional": null,
       "prioridad_destacado": null
     },
@@ -5879,7 +5896,7 @@
       "prioridad_destacado": null
     },
     {
-      "titulo": "VINMUSIC BEACH - SAB 30 ENE - SUNSRT HOUSE",
+      "titulo": "VINMUSIC BEACH - SAB 30 ENE - SUNSET HOUSE",
       "venue": "Cabo Largo",
       "ciudad": "Costa Argentina",
       "provincia": null,
@@ -5891,7 +5908,7 @@
       "imagen_url": "https://images.venti.live/user-images/1798308185698-lg.jpg",
       "ticket_url": "https://venti.live/evento/vinmusic-beach-sab-30-en-sunsrt-house",
       "fuente": "venti.live",
-      "id": "e6b0598d77f894e7",
+      "id": "fa7c40ef162c2489",
       "artista_internacional": null,
       "prioridad_destacado": null
     },
@@ -9496,6 +9513,23 @@
       "ticket_url": "https://www.movistararena.com.ar/show/9afc9e0a-feef-4503-a66b-979406f0fa9d",
       "fuente": "movistararena.com.ar",
       "id": "b271eb2e39b38147",
+      "artista_internacional": null,
+      "prioridad_destacado": null
+    },
+    {
+      "titulo": "CLAUDIA VALDES",
+      "venue": "Quality Teatro",
+      "ciudad": "Córdoba",
+      "provincia": "Córdoba",
+      "fecha_inicio": "2027-04-08T20:00:00",
+      "fecha_fin": null,
+      "categoria": "Teatro",
+      "precio_desde": 40000.0,
+      "moneda": "ARS",
+      "imagen_url": "https://contenidos.entradauno.com/cache/imagenes/productos/1583x380px_mihijaesastronauta_5a6f801d-a62f-4fff-84bd-ed42e5c5cf79.jpg",
+      "ticket_url": "https://tickets.qualitycenter.com/landing/claudia-valdes?idEspectaculoCartel=17894&cHashValidacion=7473df6c4763ca1a783004400a262e4d42825224",
+      "fuente": "entradauno.com",
+      "id": "4da32946c76ccc82",
       "artista_internacional": null,
       "prioridad_destacado": null
     },
