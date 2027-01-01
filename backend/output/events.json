@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T23:01:19.615422+00:00",
+  "generado": "2027-01-01T04:40:03.469145+00:00",
   "total_eventos": 725,
   "resumen_por_fuente": {
     "quality_center": 44,
@@ -304,8 +304,8 @@
     },
     {
       "titulo": "HOT SINCE 82 NYE 🎇 LA FINCA & FRAGMENT",
-      "venue": "Medellin Polo Club & Cabalgatas",
-      "ciudad": "Punta del Este",
+      "venue": "LA PISTA , CAMINO MEDELLÍN",
+      "ciudad": null,
       "provincia": null,
       "fecha_inicio": "2027-01-01T02:59:34.000Z",
       "fecha_fin": null,
@@ -643,7 +643,7 @@
       "prioridad_destacado": null
     },
     {
-      "titulo": "01.01.27 | CLUB QUBA TERRAZA ELECTRONICA",
+      "titulo": "01.01.27 | CLUB QUBA",
       "venue": "Quba, café de mar",
       "ciudad": "Costa Argentina",
       "provincia": null,
@@ -655,7 +655,7 @@
       "imagen_url": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
       "ticket_url": "https://venti.live/evento/s01-01-27-club-quba-terraza-electronica",
       "fuente": "venti.live",
-      "id": "1cac7da5405cf082",
+      "id": "21eeae99ca78f4d8",
       "artista_internacional": null,
       "prioridad_destacado": null
     },
@@ -1000,7 +1000,7 @@
       "prioridad_destacado": null
     },
     {
-      "titulo": "02.01.27 | CLUB QUBA TERRAZA ELECTRONICA",
+      "titulo": "02.01.27 | CLUB QUBA",
       "venue": "Quba, café de mar",
       "ciudad": "Costa Argentina",
       "provincia": null,
@@ -1012,7 +1012,7 @@
       "imagen_url": "https://images.venti.live/assets/venti_horizontal_default_flyer.png",
       "ticket_url": "https://venti.live/evento/s02-01-27-club-quba-terraza-electronica",
       "fuente": "venti.live",
-      "id": "0997cbc2dc6a1360",
+      "id": "295ba4049beaf873",
       "artista_internacional": null,
       "prioridad_destacado": null
     },
